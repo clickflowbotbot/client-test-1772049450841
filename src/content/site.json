@@ -1,0 +1,46 @@
+{
+  "business": {
+    "name": "{{BUSINESS_NAME}}",
+    "trade": "{{TRADE_TYPE}}",
+    "tagline": "{{TAGLINE}}",
+    "established": "{{YEAR}}",
+    "license": "{{LICENSE_NUMBER}}"
+  },
+  "contact": {
+    "phone": "{{PHONE}}",
+    "email": "{{EMAIL}}",
+    "address": "{{ADDRESS}}"
+  },
+  "serviceArea": ["{{SUBURB_1}}", "{{SUBURB_2}}", "{{SUBURB_3}}"],
+  "about": {
+    "headline": "{{ABOUT_HEADLINE}}",
+    "story": "{{ABOUT_STORY}}",
+    "highlights": ["{{HIGHLIGHT_1}}", "{{HIGHLIGHT_2}}", "{{HIGHLIGHT_3}}"]
+  },
+  "services": [
+    {
+      "title": "{{SERVICE_1_TITLE}}",
+      "description": "{{SERVICE_1_DESC}}",
+      "icon": "{{SERVICE_1_ICON}}"
+    }
+  ],
+  "reviews": [
+    {
+      "author": "{{REVIEW_1_AUTHOR}}",
+      "rating": 5,
+      "text": "{{REVIEW_1_TEXT}}"
+    }
+  ],
+  "social": {
+    "facebook": "{{FACEBOOK_URL}}",
+    "instagram": "{{INSTAGRAM_URL}}"
+  },
+  "cta": {
+    "primary": "{{CTA_PRIMARY}}",
+    "emergency": "{{CTA_EMERGENCY}}"
+  },
+  "seo": {
+    "title": "{{SEO_TITLE}}",
+    "description": "{{SEO_DESCRIPTION}}"
+  }
+}
